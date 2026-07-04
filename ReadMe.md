@@ -28,7 +28,7 @@ Task Handling:-
 | Task 3 | Python Functionalities on Series | Finding maximum and minimum marks,sum of marks and mean marks. Applying lambda function to get passing students and counting them.|
 | Task 4 | Create a DataFrame | Converting the DataFrame, printing the rows, its shape and column names. |
 | Task 5 | Important DataFrame Functions | Using info(), describe(), head(), tail() to get more information of the students dataframe. |
-| Task 6 | Filtering student based on passing, failing and more than average and also filtering based on the subjects. |
+| Task 6 | Filtering and Selection Condition | Filtering student based on passing, failing and more than average and also filtering based on the subjects. |
 | Task 7 | Grouping and Basic Analysis | Finding average marks per subject, counting students per subject and finding maximum marks per subject using groupby() |
 | Task 8 | Pandas Plotting (Simple Graphs) | Plotting a bar , line and histogram for students vs marks.|
 | Task 9 | Mini Use Case: Sales Data Analysis | Creating Sales DataFrame and finding total revenue, average daily revenue and counts days where revenue > average and plotting revenue vs day. |
